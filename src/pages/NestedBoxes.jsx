@@ -4,6 +4,8 @@ import Box from "../components/Box";
 function NestedBoxes() {
   const { number } = useParams();
 
+  const levels = parseInt(number) || 3;
+
   return (
     <div>
       <h1
@@ -15,7 +17,7 @@ function NestedBoxes() {
         🎨 Nested Color Boxes
       </h1>
 
-      <Box level={parseInt(number)} />
+      <Box level={levels} />
     </div>
   );
 }
